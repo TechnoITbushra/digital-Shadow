@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ظلك الرقمي | Digital Shadow — Your Invisible Identity</title>
+<meta name="color-scheme" content="dark light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>try{var m=localStorage.getItem("ds-theme")||"system";document.documentElement.dataset.theme=(m==="dark"||(m==="system"&&matchMedia("(prefers-color-scheme: dark)").matches))?"dark":"light"}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="px" aria-hidden="true"></div><div id="cur" aria-hidden="true"></div>
+<header class="hud">
+  <div class="hbox sys"><b class="mono" id="hSys">[SYSTEM: ACTIVE]</b></div>
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="hbox risk"><b class="mono" id="hRisk">RISK: --</b></div>
+  <button class="hbox themebtn mono" id="themeBtn" aria-label="تبديل الوضع">◐ SYSTEM</button>
+  <div class="meta mono"><span>PSH 2290.130</span><span id="hProg">Q 00/10</span></div>
+</header>
+<main>
+  <section id="landing" class="screen active">
+    <div class="ghost mono-ghost" aria-hidden="true">DIGITAL SHADOW</div>
+    <div class="landing">
+      <div class="txt">
+        <h1 aria-label="ظلك الرقمي"><span class="mask"><span class="k" style="--d:.1s">ظلك</span></span><span class="mask"><span class="k" style="--d:.35s">الرقمي</span></span></h1>
+        <p class="sub"><span class="mask"><span class="rv blk" style="--d:.9s">ما الذي تتركه خلفك من معلومات داخل الإنترنت الخفي؟</span></span></p>
+        <p class="feed mono" data-type="&gt; DIGITAL SHADOW — YOUR INVISIBLE IDENTITY"></p>
+        <div class="btnrow fd" style="--d:1.3s"><button class="btn" id="startBtn">استكشاف خريطة الظل الرقمي [START_SCAN]</button><button class="btn alt" id="infoBtn">ما هو الظل الرقمي؟</button></div>
+      </div>
+      <div class="figcol"><canvas class="fig" id="figLanding" aria-hidden="true"></canvas></div>
+    </div>
+    <div class="ghost f" aria-hidden="true">YOUR INVISIBLE IDENTITY</div>
+  </section>
+  <section id="map" class="screen">
+    <div class="mapgrid">
+      <aside class="dock">
+        <h2><span class="mask"><span class="rv blk" style="--d:.2s">محطات التحقيق الخمس</span></span></h2>
+        <div class="stlist" id="stList"></div>
+        <div class="stinfo" id="stInfo" aria-live="polite"></div>
+      </aside>
+      <div class="win mapwin">
+        <div class="wbar"><span class="mono">NETWORK_MAP // DIGITAL_SHADOW</span><span class="mono" id="mapCount">00/05 STATIONS</span></div>
+        <canvas id="figMap" aria-label="خريطة المحطات الخمس: اختر محطة لعرض تفاصيلها ثم ابدأ فحصها"></canvas>
+      </div>
+    </div>
+  </section>
+  <section id="scan" class="screen">
+    <h2 class="center"><span class="mask"><span class="rv blk" style="--d:.1s">المحطات</span></span></h2>
+    <div class="stepper" id="stepper"></div>
+    <div class="scan-grid">
+      <div class="qside">
+        <div class="win" id="win">
+          <div class="wbar"><span class="mono" id="wTitle">QUERY_01</span><span><i>_</i><i>×</i></span></div>
+          <div class="unitbar mono"><i class="led"></i><span id="uName">UNIT</span><div class="ugauge"><i id="uGauge"></i></div><span id="uPct">00%</span></div>
+          <div class="wbody">
+            <h3 id="qStation"></h3>
+            <p class="qtext" id="qText"></p>
+            <div class="opts" id="opts"></div>
+            <div class="verify" id="verify"></div>
+            <div class="alert" id="alert" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+        <div class="stats" id="liveStats"></div>
+      </div>
+      <div class="figwrap">
+        <span class="chip">&lt; ظلك الرقمي (Digital Shadow)</span>
+        <canvas class="fig" id="figScan" aria-label="الظل الرقمي المباشر"></canvas>
+      </div>
+    </div>
+  </section>
+  <section id="case" class="screen"><div class="x-wrap" id="xCase"></div></section>
+  <section id="protect" class="screen"><div class="x-wrap" id="xProt"></div></section>
+  <section id="result" class="screen">
+    <p class="print-only">DIGITAL SHADOW ANALYSIS REPORT</p>
+    <div class="dash">
+      <div class="rep-head">
+        <div>
+          <p class="rep-title mono" data-type="DIGITAL SHADOW ANALYSIS REPORT"></p>
+          <h2 class="title-r"><span class="mask"><span class="rv blk" style="--d:.5s">التشخيص النهائي للظل الرقمي</span></span></h2>
+        </div>
+        <div class="rep-act noprint"><span class="mono" id="repDate"></span><button class="btn alt" id="printBtn">طباعة التقرير</button></div>
+      </div>
+      <div class="strip" id="dStrip"></div>
+      <p class="disc">تقرير توعوي مبني على إجاباتك فقط، ولا يُجري أي فحص فعلي لجهازك أو حساباتك.</p>
+      <div class="res-grid">
+        <div class="panel figwrap"><span class="chip">&lt; ظلك الرقمي (Digital Shadow)</span><canvas class="fig" id="figResult" aria-label="الظل الرقمي النهائي"></canvas></div>
+        <div class="panel rpanel">
+          <div class="ptag"><span>RISK INDEX</span><i class="led"></i></div>
+          <div class="ring" id="ring"><div class="score" id="scoreVal">0%</div></div>
+          <div class="level" id="levelVal"></div>
+          <canvas id="finalRadar" aria-label="رادار نقاط الضعف في المحطات الخمس"></canvas>
+        </div>
+      </div>
+      <div class="dsec"><span class="mono">ANALYSIS</span><h3>تحليل المحطات</h3></div>
+      <div class="stn-grid" id="stnGrid"></div>
+      <div id="bars" hidden></div>
+      <div hidden><ul id="strengths"></ul><ul id="weaknesses"></ul><ul id="vulns"></ul></div>
+      <div class="foot"><button class="btn" id="nextBtn">استكشاف الخدمات الوطنية السيبرانية [NEXT: NATIONAL_SERVICES]</button></div>
+    </div>
+  </section>
+  <section id="services" class="screen">
+    <h2 class="title-r"><span class="mask"><span class="rv blk" style="--d:.1s">التحصين الرقمي والخدمات الوطنية السيبرانية</span></span></h2>
+    <div class="ctitle mono">Saudi National Services Console</div>
+    <div class="svc-grid" id="svcGrid"></div>
+    <div class="foot"><button class="btn amber" id="rebootBtn">إعادة الدخول والبدء من جديد [REBOOT_SCAN]</button></div>
+  </section>
+</main>
+<nav class="rail" aria-label="التنقل بين الشاشات">
+  <button data-go="landing" aria-label="الشاشة الرئيسية"></button><button data-go="map" aria-label="خريطة الظل الرقمي"></button><button data-go="case" aria-label="غرفة التحقيق"></button><button data-go="protect" aria-label="حماية الخصوصية"></button><button data-go="result" aria-label="تقرير التحليل"></button><button data-go="services" aria-label="الخدمات الوطنية"></button>
+</nav>
+<i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i>
+<div class="telem" id="telem" aria-hidden="true">X 0000 Y 0000 // SCANNING TELEMETRY</div>
+<div class="modal hide" id="hint" hidden role="dialog" aria-modal="true" aria-labelledby="hintTitle">
+  <div class="win hint">
+    <div class="wbar"><span class="mono">SYSTEM_BRIEF // WHAT_IS_IT</span><button class="x" id="hintClose" aria-label="إغلاق">×</button></div>
+    <div class="wbody">
+      <h3 id="hintTitle">«ظلك الرقمي»</h3>
+      <p>تجربة تفاعلية تحوّل خصوصيتك على الإنترنت إلى مشهد حيّ؛ كل قرار تأخذه يكشف أو يقلّص أثرك الرقمي أمام عينيك قبل أن يتحوّل إلى ثغرة حقيقية.</p>
+      <ul>
+        <li><b>خريطة ظل حية</b>شخصية رقمية تتصل بخمس عقد (الدخول، الأذونات، الكاميرا والصور، الموقع، والروابط والرسائل) وتمدّد ظلها كلما زادت المخاطر.</li>
+        <li><b>محاكاة قرارات يومية</b>أسئلة سريعة وفحص تفاعلي للروابط يبيّن لك أثر اختياراتك لحظياً دون أي بيانات حقيقية.</li>
+        <li><b>تشخيص وتحصين وطني</b>نتيجة واضحة، رادار للمخاطر، أبرز الثغرات وطرق إغلاقها، ثم بوابة مباشرة للخدمات الوطنية السيبرانية.</li>
+      </ul>
+      <div class="hint-foot"><button class="btn alt" id="hintOk">حسناً [OK]</button></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal hide" id="evm" hidden role="dialog" aria-modal="true" aria-label="ملف دليل"></div>
+
+<div class="notice">سيناريوهات توعوية لتتبع الظل الرقمي</div>
+<script src="script.js"></script>
+</body>
+</html>
